@@ -2,6 +2,17 @@
 
 Can a two-joint robot arm skip expensive trajectory scores without changing its next command? This project compares an exhaustive controller with one that uses a lower bound to rule out uncompetitive commands. Both check every candidate trajectory against the same exclusion disk.
 
+![Slowed MuJoCo replay of a two-joint arm reaching a target in eight planning rounds, with tip error falling from 557.3 to 23.9 mm.](replay.gif)
+
+Each frame shows an executed MuJoCo pose at a 20 ms simulation interval, played at one eighth speed. The orange path traces the tip, with circles at planning boundaries. The hatched disk excludes sampled **tip** positions only. A link may pass through it. The score counter compares the number of full path evaluations with the number of eligible commands in the current round.
+
+To regenerate the GIF after installing MuJoCo, run the following from the repository root. [The rendering script](render_replay.py) observes the original demonstration while it runs, excluding candidate rollouts from the executed trajectory.
+
+```sh
+python -m pip install "matplotlib>=3.7" "Pillow>=10"
+python render_replay.py
+```
+
 ## Run the public demo
 
 Use Python 3.10 or newer in a virtual environment. The benchmark and seven tests require only NumPy.
