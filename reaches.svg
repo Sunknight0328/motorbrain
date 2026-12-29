@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="384" viewBox="0 0 960 384">
+<rect width="960" height="384" rx="12" fill="#faf8f2"/>
+<g font-family="Arial, sans-serif" fill="#172f36">
+<text x="30" y="42" text-anchor="start" font-size="27" font-weight="700">Which targets benefited from finer control?</text>
+<text x="930" y="42" text-anchor="end" font-size="16" font-weight="400">MuJoCo    /    96 paired cases</text>
+<text x="30" y="73" text-anchor="start" font-size="17" font-weight="400">Each marker compares the same target and exclusion disk. A reach ends below 25 mm of tip error.</text>
+<text x="256" y="121" text-anchor="middle" font-size="19" font-weight="700">Open</text>
+<text x="176" y="148" text-anchor="middle" font-size="11" font-weight="400">-120</text>
+<text x="31" y="183" text-anchor="start" font-size="17" font-weight="700">300 mm</text>
+<rect x="168" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<text x="31" y="219" text-anchor="start" font-size="17" font-weight="700">450 mm</text>
+<rect x="168" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<text x="31" y="255" text-anchor="start" font-size="17" font-weight="700">600 mm</text>
+<circle cx="176" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="199" y="148" text-anchor="middle" font-size="11" font-weight="400">-90</text>
+<rect x="191" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="199" cy="213" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="191" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="222" y="148" text-anchor="middle" font-size="11" font-weight="400">-60</text>
+<circle cx="222" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="214" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="222" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="245" y="148" text-anchor="middle" font-size="11" font-weight="400">-30</text>
+<circle cx="245" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="237" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="237" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="268" y="148" text-anchor="middle" font-size="11" font-weight="400">30</text>
+<circle cx="268" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="260" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="268" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="291" y="148" text-anchor="middle" font-size="11" font-weight="400">60</text>
+<rect x="283" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="291" cy="213" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="283" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="314" y="148" text-anchor="middle" font-size="11" font-weight="400">90</text>
+<circle cx="314" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="306" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="314" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="337" y="148" text-anchor="middle" font-size="11" font-weight="400">120</text>
+<rect x="329" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="329" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="329" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="446" y="121" text-anchor="middle" font-size="19" font-weight="700">Midpoint</text>
+<text x="366" y="148" text-anchor="middle" font-size="11" font-weight="400">-120</text>
+<rect x="358" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="358" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="366" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="389" y="148" text-anchor="middle" font-size="11" font-weight="400">-90</text>
+<rect x="381" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="389" cy="213" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="381" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="412" y="148" text-anchor="middle" font-size="11" font-weight="400">-60</text>
+<circle cx="412" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="404" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="412" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="435" y="148" text-anchor="middle" font-size="11" font-weight="400">-30</text>
+<circle cx="435" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="427" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="427" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="458" y="148" text-anchor="middle" font-size="11" font-weight="400">30</text>
+<circle cx="458" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="450" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="458" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="481" y="148" text-anchor="middle" font-size="11" font-weight="400">60</text>
+<rect x="473" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="481" cy="213" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="473" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="504" y="148" text-anchor="middle" font-size="11" font-weight="400">90</text>
+<circle cx="504" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="496" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="504" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="527" y="148" text-anchor="middle" font-size="11" font-weight="400">120</text>
+<rect x="519" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="519" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="519" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="636" y="121" text-anchor="middle" font-size="19" font-weight="700">Arc</text>
+<text x="556" y="148" text-anchor="middle" font-size="11" font-weight="400">-120</text>
+<rect x="548" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="548" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="556" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="579" y="148" text-anchor="middle" font-size="11" font-weight="400">-90</text>
+<rect x="571" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="579" cy="213" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="571" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="602" y="148" text-anchor="middle" font-size="11" font-weight="400">-60</text>
+<circle cx="602" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="594" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="602" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="625" y="148" text-anchor="middle" font-size="11" font-weight="400">-30</text>
+<circle cx="625" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="617" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="617" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="648" y="148" text-anchor="middle" font-size="11" font-weight="400">30</text>
+<circle cx="648" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="640" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="648" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="671" y="148" text-anchor="middle" font-size="11" font-weight="400">60</text>
+<rect x="663" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="671" cy="213" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="663" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="694" y="148" text-anchor="middle" font-size="11" font-weight="400">90</text>
+<circle cx="694" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="686" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="694" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="717" y="148" text-anchor="middle" font-size="11" font-weight="400">120</text>
+<rect x="709" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="709" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="709" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="826" y="121" text-anchor="middle" font-size="19" font-weight="700">Wide arc</text>
+<text x="746" y="148" text-anchor="middle" font-size="11" font-weight="400">-120</text>
+<rect x="738" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="746" cy="213" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<path d="M739 242l14 14m-14 0l14 -14" stroke="#bd4422" stroke-width="4"/>
+<text x="769" y="148" text-anchor="middle" font-size="11" font-weight="400">-90</text>
+<circle cx="769" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="761" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<path d="M762 242l14 14m-14 0l14 -14" stroke="#bd4422" stroke-width="4"/>
+<text x="792" y="148" text-anchor="middle" font-size="11" font-weight="400">-60</text>
+<circle cx="792" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="784" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="784" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="815" y="148" text-anchor="middle" font-size="11" font-weight="400">-30</text>
+<circle cx="815" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<circle cx="815" cy="213" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<circle cx="815" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="838" y="148" text-anchor="middle" font-size="11" font-weight="400">30</text>
+<circle cx="838" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="830" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<path d="M831 242l14 14m-14 0l14 -14" stroke="#bd4422" stroke-width="4"/>
+<text x="861" y="148" text-anchor="middle" font-size="11" font-weight="400">60</text>
+<circle cx="861" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="853" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="861" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="884" y="148" text-anchor="middle" font-size="11" font-weight="400">90</text>
+<circle cx="884" cy="177" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<rect x="876" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<circle cx="884" cy="249" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="907" y="148" text-anchor="middle" font-size="11" font-weight="400">120</text>
+<rect x="899" y="169" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="899" y="205" width="16" height="16" rx="3" fill="#007869"/>
+<rect x="899" y="241" width="16" height="16" rx="3" fill="#007869"/>
+<text x="30" y="119" text-anchor="start" font-size="14" font-weight="400">Target angle (°)</text>
+<text x="30" y="148" text-anchor="start" font-size="14" font-weight="400">Target radius</text>
+<path d="M30 283H930" stroke="#bac7c5"/>
+<circle cx="44" cy="316" r="7" stroke="#4f655f" stroke-width="2.5" fill="none"/>
+<text x="64" y="322" text-anchor="start" font-size="17" font-weight="700">Both reached  41</text>
+<rect x="261" y="308" width="16" height="16" rx="3" fill="#007869"/>
+<text x="289" y="322" text-anchor="start" font-size="17" font-weight="700">Fine only  52</text>
+<path d="M487 309l14 14m-14 0l14 -14" stroke="#bd4422" stroke-width="4"/>
+<text x="514" y="322" text-anchor="start" font-size="17" font-weight="700">Both missed  3</text>
+<path d="M712 309l14 14m-14 0l14 -14" stroke="#704985" stroke-width="4"/>
+<text x="739" y="322" text-anchor="start" font-size="17" font-weight="700">Fixed only  0</text>
+<text x="30" y="360" text-anchor="start" font-size="16" font-weight="400">Fixed uses one velocity grid. Fine quarters the velocity steps within 100 mm of the target.</text>
+</g></svg>

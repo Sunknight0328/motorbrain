@@ -49,7 +49,7 @@ def path_cost(batch, rows, actions):
     return 0.10 * norm2(delta).mean(axis=-1)
 
 
-def choose(batch, *, conditional):
+def choose(batch, *, conditional, commands=COMMANDS):
     """Minimise (cost, command index). Both modes check every exclusion sample."""
     xy = batch.xy
     if xy.ndim != 4 or xy.shape[1] != len(COMMANDS) or xy.shape[2] < 3 or xy.shape[3] != 2:
@@ -61,9 +61,11 @@ def choose(batch, *, conditional):
     if not all(np.isfinite(a).all() for a in (xy, batch.target, batch.obstacle, batch.radius)):
         raise ValueError("non-finite input")
 
+    if commands.shape != COMMANDS.shape or not np.isfinite(commands).all():
+        raise ValueError("expected 25 finite pairs of joint velocities")
     clearance2 = norm2(xy - batch.obstacle[:, None, None])
     allowed = np.all(clearance2 > batch.radius[:, None, None] ** 2, axis=2)
-    lower = norm2(xy[:, :, -1] - batch.target[:, None]) + 0.0005 * norm2(COMMANDS)
+    lower = norm2(xy[:, :, -1] - batch.target[:, None]) + 0.0005 * norm2(commands)
     lower[~allowed] = np.inf
     exact = np.full_like(lower, np.inf)
     pending = allowed.copy()

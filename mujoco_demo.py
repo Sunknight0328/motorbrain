@@ -40,11 +40,11 @@ def advance(model, state, command):
     return state.site("tip").xpos[:2].copy()
 
 
-def rollouts(model, current):
+def rollouts(model, current, commands=COMMANDS):
     """Restart every action from the same simulator state."""
-    trace = np.empty((len(COMMANDS), STEPS + 1, 2))
+    trace = np.empty((len(commands), STEPS + 1, 2))
     probe = mj.MjData(model)
-    for i, command in enumerate(COMMANDS):
+    for i, command in enumerate(commands):
         mj.mj_resetData(model, probe)
         probe.qpos[:] = current.qpos
         probe.qvel[:] = current.qvel

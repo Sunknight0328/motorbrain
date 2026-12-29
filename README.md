@@ -1,6 +1,45 @@
-# MotorBrain · Conditional action scoring
+# MotorBrain · Two-joint arm control
 
-Can a two-joint robot arm skip expensive trajectory scores without changing its next command? This project compares an exhaustive controller with one that uses a lower bound to rule out uncompetitive commands. Both check every candidate trajectory against the same exclusion disk.
+**41 → 93 successful reaches in 96 paired MuJoCo cases.** The original velocity grid often left the tip just outside a 25 mm goal. A finer grid near the target recovered 52 timeouts and kept all 41 previous successes. Both policies consider 25 commands per round.
+
+This independent, AI-assisted public experiment tests two different changes. Finer commands improve reachability on this grid. Conditional scoring reduces the work required to choose a command. The original project's separate figures appear [below](#original-project-and-scope).
+
+![MuJoCo target grid with 41 shared successes, 52 additional reaches with refinement and 3 shared timeouts, all with a wide exclusion disk.](reaches.svg)
+
+## What changed and what still fails
+
+The baseline tries five joint velocities spaced 0.75 rad/s apart on each axis. Inside **100 mm** of a goal, the new policy divides each velocity by four. This decreases the spacing to 0.1875 rad/s and also lowers the maximum speed. The effort penalty uses the actual commanded velocities. Each round predicts 240 ms of motion and executes the first 80 ms.
+
+| Measurement | Fixed grid | Near-goal refinement |
+| --- | ---: | ---: |
+| Reached below 25 mm within 60 rounds | 41 / 96 | 93 / 96 |
+| Median terminal tip error over all cases | 27.08 mm | 21.53 mm |
+| Planning rounds, including failures | 3,932 | 1,935 |
+| Legal paths scored by exhaustive selection | 93,658 | 44,514 |
+| Legal paths scored by conditional selection | 5,448 | 3,816 |
+
+**Trade-off.** Across the 41 cases both policies solved, the median paired change was **two extra planning rounds**. A smaller step can slow an already successful approach. In one open case (300 mm, −120°), the baseline timed out at 29.77 mm. Refinement reached 21.78 mm in 25 rounds.
+
+**Failure analysis.** Both policies timed out on three 600 mm targets (−120°, −90°, +30°) with the wide disk. None entered the 100 mm switching range. A finer final approach cannot resolve these cases. A future experiment could compare longer-horizon routing around the disk.
+
+**Scoring check.** At all **5,867** planning rounds, exhaustive and conditional selection returned identical actions and costs on the same rollouts. Conditional selection skipped 93.30% of legal path scores (138,172 → 9,264). Both selectors still simulate every candidate. This count alone establishes no CPU speedup.
+
+### Reproduce the comparison
+
+```sh
+python -m pip install -r requirements.txt "mujoco==3.17.0"
+python reach_suite.py
+python plot_reaches.py
+python -m unittest -v
+```
+
+[The suite](reach_suite.py) writes [all 192 episode records](reaches.csv). [The plotter](plot_reaches.py) reads that CSV. The recorded run used NumPy 2.5.5 and MuJoCo 3.17.0. Tests check the saved results and rerun representative cases with MuJoCo installed.
+
+Each policy starts at rest at joint angles (−0.25, 0.65) radians. The same 24 targets repeat across four layouts. The midpoint disk sits halfway from the initial tip to the target. The arc disk sits 650 mm from the shoulder at half the target angle. Both have a 45 mm radius. The wide arc increases it to 100 mm. The open layout keeps the disk outside the workspace. The arc layouts were added to stress the initial open and midpoint comparison.
+
+Every executed tip sample must match its predicted position and stay outside the disk. Sampling every 20 ms leaves motion between samples and link collisions unchecked. These cases share one starting posture and deterministic dynamics. Results describe this small grid only.
+
+## Watch one trajectory
 
 ![Slowed MuJoCo replay of a two-joint arm reaching a target in eight planning rounds, with tip error falling from 557.3 to 23.9 mm.](replay.gif)
 
@@ -15,7 +54,7 @@ python render_replay.py
 
 ## Run the public demo
 
-Use Python 3.10 or newer in a virtual environment. The benchmark and seven tests require only NumPy.
+Use Python 3.10 or newer in a virtual environment. The kinematic benchmark and nine tests require only NumPy. The simulation test skips when MuJoCo is absent.
 
 ```sh
 python -m pip install -r requirements.txt
